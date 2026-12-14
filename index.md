@@ -9,7 +9,7 @@ title: Bryan Kim
 ![Profile Picture]({{ "assets/images/profile-pic.jpg" | relative_url }}){: class="profile-image"}
 
  
-My name is Bryan Kim, and I am a junior at Cornell University majoring in mechanical engineering with a minor in business. 
+My name is Bryan Kim, and I am a senior at Cornell University majoring in mechanical engineering with a minor in business. 
 <br>
 <a href="https://drive.google.com/file/d/1hUcT9E15Pzq9EkH3Myrmt7SfDagZ2ZVb/view?usp=sharing">My CV</a>
 <br>
@@ -27,6 +27,9 @@ Take a look at my projects below:
 <a href="https://drive.google.com/file/d/12zHCBByjcMdL-t2QltPqx9VAnSKFc5hs/view?usp=sharing"> Heat Transfer (MAE 3240) HW5 </a>
 <br>
 <a href="https://drive.google.com/file/d/1J5iC8lZYphcikxR-fl6Vl9wfKjiuyewt/view?usp=sharing"> Mechatronics (MAE 3780) Final Report </a> This was the robot that won my team 3rd place during Cornell's annual Cube Craze Competition. The goal of the competition was to have this robot collect as many one inch cubes as possible within a minute. I worked on the mechanical design of it, such as the motors that controlled the arms and the steering system, while my teammates Joseph Kunken and Alan Munschy handled the coding and electrical aspects. 
+<br>
+<a href="https://drive.google.com/file/d/1XHfrLa4u1Rm-pZmhcQgagIu7HsdrNV6N/view?usp=sharing"> Heat Transfer Lab (MAE 4272) Turbine Design Project </a>
+
 
 
  
